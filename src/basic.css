@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&display=swap");
+
+:root {
+  --color-purp: #6F1EAA;
+  --color-dark-purp: #48156D;
+  --color-lightpurp: #F6F3FA;
+  --color-dark: #222;
+  --color-white: #FFFF;
+  --color-peach:#FEF7E5;
+  --color-lightgray: #FAF9F6;
+  --color-lightgreen: #DFF5F6;
+
+  --font-main: "Crimson Text", serif;
+
+  --width-main: 1440px;
+  --height-main: 4966px;
+
+  --height-header: 93px;
+  --height-content: 4292px;
+  --height-footer: 581px;
+}
+

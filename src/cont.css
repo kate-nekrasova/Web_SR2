@@ -1,0 +1,335 @@
+.article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 600px;
+  background: var(--color-peach);
+  padding: 90px 60px 0 60px;
+}
+
+.content_part1 {
+  max-width: 550px;
+  text-align: center;
+}
+
+.content_part1 h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.content_part1 p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.image_rabbit img {
+  width: 400px;
+  height: auto;
+  margin-top: 40px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  padding: 80px 60px;
+  box-sizing: border-box;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.content_part2_left {
+  max-width: 600px;
+}
+
+.content_part2_left h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.image_dalmatian img {
+  width: 347px;
+  height: auto;
+  border-radius: 16px;
+}
+
+.content_part2_right {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.right_block {
+  color: var(--color-dark);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.right_block h3 {
+  color: var(--color-purp);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.how_it_works {
+  width: 100%;
+  text-align: center;
+  padding: 100px 60px;
+  background: var(--color-lightgray);
+  box-sizing: border-box;
+}
+
+.how_it_works h2 {
+  font-size: 44px;
+  font-weight: 400;
+  margin-bottom: 100px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.step {
+  width: 300px;
+  font-size: 16px;
+  color: var(--color-dark);
+  text-align: center;
+}
+
+.step h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.for_vets {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  width: 100%;
+  padding: 100px 60px;
+  background-color: var(--color-lightpurp);
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+.for_vets_image img {
+  width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.for_vets_text {
+  max-width: 660px;
+  font-size: 17px;
+  color: var(--color-dark);
+  line-height: 1.7;
+}
+
+.for_vets_text h1 {
+  color: var(--color-purp);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.for_vets_text h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.pets_love {
+  width: 100%;
+  text-align: center;
+  padding: 100px 60px;
+  font-size: 18px;
+  color: var(--color-dark);
+  margin-bottom: 40px;
+  box-sizing: border-box;
+}
+
+.pets_love h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.tootsie {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: var(--color-lightgreen);
+  width: 100%;
+  padding: 40px 60px;
+  border-radius: 16px;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+.tootsie_photo img {
+  width: 250px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.tootsie_text {
+  flex: 1;
+  color: var(--color-dark);
+}
+
+.quote {
+  font-size: 17px;
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.author {
+  color: var(--color-purp);
+  font-weight: bold;
+  text-align: left;
+}
+
+.wild {
+  width:100%;
+  text-align: center;
+  padding: 100px 60px;
+  background: var(--color-lightgray);
+  box-sizing: border-box;
+}
+
+.wild h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.wild .wild_text {
+  font-size: 18px;
+  color: var(--color-dark);
+  margin: 0 auto 60px auto;
+
+}
+
+.articles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.post {
+  width: 320px;
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.post img {
+  border-radius: 12px;
+  margin-bottom: 15px;
+  width: 100%;
+  height: auto;
+}
+
+.post .date {
+  font-size: 14px;
+  color: #999999;
+  margin-bottom: 5px;
+}
+
+.post h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.post .desc {
+  font-size: 16px;
+  color: var(--color-dark);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.post .read-more {
+  color: var(--color-purp);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .article {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .info, 
+  .for_vets {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .tootsie {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 320px) {
+  .article,
+  .info,
+  .for_vets,
+  .pets_love,
+  .wild {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .steps {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .tootsie {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .tootsie_photo img {
+    width: 180px;
+  }
+
+  .content_part1 h1 {
+    font-size: 32px;
+  }
+
+  .how_it_works h2 {
+    font-size: 32px;
+  }
+
+  .for_vets_text h2 {
+    font-size: 26px;
+  }
+
+  .wild .wild_text {
+    width: 100%;
+  }
+}
